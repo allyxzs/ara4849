@@ -1,0 +1,33 @@
+{
+ "n": 4849,
+ "name": "Thrift & Vintage Hunting Curator",
+ "function": "thrift & vintage hunting curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#06d6a0",
+ "layout": "rail",
+ "port": 48490,
+ "defaults": [
+  48.0,
+  12.0,
+  2.0,
+  10.0
+ ],
+ "result": [
+  36.0,
+  3.6,
+  32.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (thrift finds)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"50\" cy=\"50\" r=\"26\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"6\"/><path d=\"M68 68 L94 94\" stroke=\"#06d6a0\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M38 50 h24 M50 38 v24\" stroke=\"#06d6a0\" stroke-width=\"4\"/></svg>"
+}
