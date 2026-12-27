@@ -1,0 +1,10 @@
+name: ara4849
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Thrift & Vintage Hunting Curator — thrift & vintage hunting curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4849, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4849:
+    main: src/main.cr
